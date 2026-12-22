@@ -18,6 +18,7 @@
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/dgayathri0808-wq/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1470-shuffle-the-array](https://github.com/dgayathri0808-wq/leetcode/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/dgayathri0808-wq/leetcode/tree/master/1480-running-sum-of-1d-array) |
+| [1512-number-of-good-pairs](https://github.com/dgayathri0808-wq/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1672-richest-customer-wealth](https://github.com/dgayathri0808-wq/leetcode/tree/master/1672-richest-customer-wealth) |
 | [1929-concatenation-of-array](https://github.com/dgayathri0808-wq/leetcode/tree/master/1929-concatenation-of-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/dgayathri0808-wq/leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -37,6 +38,7 @@
 | [0013-roman-to-integer](https://github.com/dgayathri0808-wq/leetcode/tree/master/0013-roman-to-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/dgayathri0808-wq/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/dgayathri0808-wq/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [1512-number-of-good-pairs](https://github.com/dgayathri0808-wq/leetcode/tree/master/1512-number-of-good-pairs) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/dgayathri0808-wq/leetcode/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2235-add-two-integers](https://github.com/dgayathri0808-wq/leetcode/tree/master/2235-add-two-integers) |
 | [2310-sum-of-numbers-with-units-digit-k](https://github.com/dgayathri0808-wq/leetcode/tree/master/2310-sum-of-numbers-with-units-digit-k) |
@@ -70,6 +72,7 @@
 | [0169-majority-element](https://github.com/dgayathri0808-wq/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/dgayathri0808-wq/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/dgayathri0808-wq/leetcode/tree/master/0242-valid-anagram) |
+| [1512-number-of-good-pairs](https://github.com/dgayathri0808-wq/leetcode/tree/master/1512-number-of-good-pairs) |
 | [2670-find-the-distinct-difference-array](https://github.com/dgayathri0808-wq/leetcode/tree/master/2670-find-the-distinct-difference-array) |
 ## String
 |  |
@@ -127,4 +130,5 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/dgayathri0808-wq/leetcode/tree/master/0169-majority-element) |
+| [1512-number-of-good-pairs](https://github.com/dgayathri0808-wq/leetcode/tree/master/1512-number-of-good-pairs) |
 <!---LeetCode Topics End-->
