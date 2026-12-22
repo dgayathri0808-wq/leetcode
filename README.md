@@ -16,6 +16,7 @@
 | [0169-majority-element](https://github.com/dgayathri0808-wq/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/dgayathri0808-wq/leetcode/tree/master/0217-contains-duplicate) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/dgayathri0808-wq/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/dgayathri0808-wq/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1470-shuffle-the-array](https://github.com/dgayathri0808-wq/leetcode/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/dgayathri0808-wq/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/dgayathri0808-wq/leetcode/tree/master/1512-number-of-good-pairs) |
@@ -72,6 +73,7 @@
 | [0169-majority-element](https://github.com/dgayathri0808-wq/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/dgayathri0808-wq/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/dgayathri0808-wq/leetcode/tree/master/0242-valid-anagram) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/dgayathri0808-wq/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/dgayathri0808-wq/leetcode/tree/master/1512-number-of-good-pairs) |
 | [2670-find-the-distinct-difference-array](https://github.com/dgayathri0808-wq/leetcode/tree/master/2670-find-the-distinct-difference-array) |
 ## String
@@ -117,6 +119,7 @@
 | [0169-majority-element](https://github.com/dgayathri0808-wq/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/dgayathri0808-wq/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/dgayathri0808-wq/leetcode/tree/master/0242-valid-anagram) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/dgayathri0808-wq/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Trie
 |  |
 | ------- |
@@ -131,4 +134,8 @@
 | ------- |
 | [0169-majority-element](https://github.com/dgayathri0808-wq/leetcode/tree/master/0169-majority-element) |
 | [1512-number-of-good-pairs](https://github.com/dgayathri0808-wq/leetcode/tree/master/1512-number-of-good-pairs) |
+## Counting Sort
+|  |
+| ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/dgayathri0808-wq/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 <!---LeetCode Topics End-->
