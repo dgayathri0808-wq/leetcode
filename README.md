@@ -35,6 +35,7 @@
 | [0088-merge-sorted-array](https://github.com/dgayathri0808-wq/leetcode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/dgayathri0808-wq/leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/dgayathri0808-wq/leetcode/tree/master/0344-reverse-string) |
+| [0876-middle-of-the-linked-list](https://github.com/dgayathri0808-wq/leetcode/tree/master/0876-middle-of-the-linked-list) |
 ## Math
 |  |
 | ------- |
@@ -145,4 +146,8 @@
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/dgayathri0808-wq/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Linked List
+|  |
+| ------- |
+| [0876-middle-of-the-linked-list](https://github.com/dgayathri0808-wq/leetcode/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
