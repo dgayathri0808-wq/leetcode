@@ -43,6 +43,7 @@
 | [0007-reverse-integer](https://github.com/dgayathri0808-wq/leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/dgayathri0808-wq/leetcode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/dgayathri0808-wq/leetcode/tree/master/0013-roman-to-integer) |
+| [0069-sqrtx](https://github.com/dgayathri0808-wq/leetcode/tree/master/0069-sqrtx) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/dgayathri0808-wq/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/dgayathri0808-wq/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1512-number-of-good-pairs](https://github.com/dgayathri0808-wq/leetcode/tree/master/1512-number-of-good-pairs) |
@@ -108,6 +109,7 @@
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/dgayathri0808-wq/leetcode/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/dgayathri0808-wq/leetcode/tree/master/0069-sqrtx) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -157,4 +159,8 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/dgayathri0808-wq/leetcode/tree/master/0141-linked-list-cycle) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/dgayathri0808-wq/leetcode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
